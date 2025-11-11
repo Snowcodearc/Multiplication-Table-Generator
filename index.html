@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table</title>
+    <link rel="stylesheet" href="./style.css">
+<style>
+     #GenerateBox{
+            display: flex;
+            justify-content: space-around;
+            margin: 10px 0 0 0;
+            gap: 2em;
+            width: 100%;
+            flex-wrap: wrap;
+        }
+</style>
+</head>
+<body>
+    <section>
+        <div class="Hero">
+            <h1>Multiplication Table Generator</h1>
+            <p>Generate a Multiplication Table</p>
+
+            <div class="inp">
+                <span>from <input type="number" id="input1"></span>
+                <span>To: <input type="number" id="input2"></span>
+                <button onclick="TableGenerate()"id="btn">Generate</button>
+            </div>
+        </div>
+
+        <div id="GenerateBox">
+            
+        </div>
+    </section>
+</body>
+<script src="./script.js"></script>
+</html> 
+

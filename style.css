@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    background-color: bisque;
+}
+.Hero{
+    justify-content: center;
+    align-items: center;
+}
+.Hero h1{
+    font-weight: 700;
+    margin: 20px 0 0 20px;
+}
+.Hero p{
+    font-weight: 500;
+    margin: 20px 0 0 20px;
+}
+.Hero .inp{
+    font-weight: 500;
+    margin: 20px 0 0 20px;
+}
+.Hero .inp button{
+    padding: 5px 5px 5px 5px;
+    background-color: rgb(182, 120, 45);
+    border: none;
+    border-radius: 3px;
+}
